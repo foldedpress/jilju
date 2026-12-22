@@ -1,8 +1,8 @@
-# 질주체 Jilju 1.000
+# 질주체 Jilju 1.100
 
 ![질주체](images/og.png)
 
-오른쪽으로 12도 기울이고, 가로획의 왼쪽 끝을 모두 칼날처럼 깎은 글꼴입니다. 바람이 앞에서 불어와 뒤로 지나간 듯 보이도록 했습니다. ㅅ, ㅈ, ㅊ은 받침 자리에서도 두 다리를 곧게 벌려 힘 있게 서게 했습니다.
+오른쪽으로 12도 기울이고, 가로획의 왼쪽 끝을 모두 칼날처럼 깎은 글꼴입니다. 바람이 앞에서 불어와 뒤로 지나간 듯 보이도록 했습니다. ㅅ, ㅈ, ㅊ의 오른 다리는 어느 글자에서나 기둥과 나란히 내려오게 했습니다.
 
 Stripe에는 글자의 위쪽에 속도선을 그었습니다. 줄은 아래로 갈수록 26에서 54까지 굵어지고, 틈은 46에서 18까지 좁아지다 통으로 이어집니다(글자 크기 1,000 기준).
 
@@ -12,16 +12,16 @@ Stripe에는 글자의 위쪽에 속도선을 그었습니다. 줄은 아래로 
 
 [Jilju.zip](https://github.com/foldedpress/jilju/releases/latest/download/Jilju.zip): OTF, 웹용 WOFF2, 라이선스 전문
 
-1.000은 0.600을 처음 공개한 뒤 획 굵기를 고르게 맞추고(0.700) 이어 세 차례(0.800, 0.900, 1.000) 더 고친 판입니다. 그래도 지금까지는 맥의 크롬 브라우저에서만 확인했습니다. 종이에 찍어 보거나 인디자인, 일러스트레이터, 윈도에서 써 보지는 못했습니다.
+지금까지는 맥의 크롬 브라우저에서만 확인했습니다. 종이에 찍어 보거나 인디자인, 일러스트레이터, 윈도에서 써 보지는 못했습니다.
 
-## 1.000에서 바뀐 내용
+## 1.100에서 바뀐 내용
 
-- 칼날을 길게, 왼쪽으로 더 뻗게 했습니다.
-- 성긴 글자의 기둥을 가로줄기 굵기에 묶었고, ㅆ, ㅉ의 두 ㅅ 사이를 12에서 33으로 띄웠습니다.
-- ㅇ의 속을 84 남겨 앎, 읽, 응에서 눌리지 않게 했습니다.
-- 획 굵기 폭비 Regular 1.46에서 1.35로, Stripe 1.39 그대로
+- 주, 조, 좌의 ㅈ이 질, 체의 ㅈ, ㅊ과 다른 모양이었습니다. 두 다리를 벌리던 꼴을 없애고, ㅅ, ㅈ, ㅊ 모두 오른 다리가 어깨에서 꺾여 기둥과 나란히 내려오는 한 가지 모양으로 맞췄습니다. 받침도 같습니다.
+- ㅈ, ㅊ의 왼 삐침이 윗줄 칼날이 끝나는 데서 바로 이어지게 했습니다.
+- ㅜ, ㅠ, ㅝ, ㅞ, ㅍ, ㄲ에서 칼날 끝과 기둥이 조금씩 어긋나 생긴 턱을 없앴습니다.
+- 짙기 편차 Regular 13.1%에서 12.8%로
 
-폭비는 완성형 2,350자에서 잰 획 굵기의 5%와 95% 사이 비율이고, 짙기 편차는 글자마다 먹이 차지하는 넓이의 편차입니다. 둘 다 작을수록 고릅니다. 전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+짙기 편차는 글자마다 먹이 차지하는 넓이의 편차입니다. 작을수록 고릅니다. 전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
 
 ## 견본
 
@@ -74,7 +74,7 @@ A heavy Hangul face slanted 12 degrees, with every horizontal stroke cut to a bl
 
 - All 11,172 modern Hangul syllables, Latin with European accents, Greek, figures, punctuation and symbols: 12,322 characters
 - Styles: Regular, Stripe
-- 1.000 comes after three rounds of revision since the first release (0.600), but so far it has been checked only in Chrome on macOS, not in print, InDesign, Illustrator or Windows.
+- 1.100 gives ㅅ, ㅈ and ㅊ one skeleton in every position. So far it has been checked only in Chrome on macOS, not in print, InDesign, Illustrator or Windows.
 - Free for commercial use under the SIL Open Font License 1.1
 
 This font was made with AI. Claude was used for the drawing scripts, font production, checks, web page and this document. Han Haram set the direction, chose between versions and pointed out what to fix. No image-generation AI was used.

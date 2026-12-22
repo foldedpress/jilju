@@ -29,7 +29,7 @@ def letters(key,st,W,XH):
     elif getattr(st,'cw',0): LT=roman.knock(LT,st.tv,st.th,st.cw)
     return roman.dress(LT,st,XH,HANS[key]() if st.kind=='tri' else None)
 COMP=[chr(c) for c in range(0x3131,0x3164)]
-VER='1.000'
+VER='1.100'
 ONLY=[ord(c)-0xAC00 for c in os.environ['ONLY'] if '가'<=c<='힣'] if 'ONLY' in os.environ else range(11172)      # 시험 굽기: ONLY='고칠 글자들'
 DROP=[]
 def slice_(p,cut,m):
