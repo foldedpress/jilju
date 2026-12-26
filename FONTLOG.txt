@@ -4,7 +4,7 @@ FONTLOG for 질주체 (Jilju)
 획의 왼쪽 끝을 칼날로 깎은 기운 글꼴
 A heavy Hangul face slanted 12 degrees, with every horizontal stroke cut to a blade on the left. The Stripe cut adds speed lines that thicken toward the baseline.
 
-Version 1.100, 2026-12-22
+Version 1.101, 2026-12-26
 License: SIL Open Font License 1.1 (OFL.txt)
 
 AI
@@ -15,6 +15,13 @@ No image-generation AI was used.
 
 ChangeLog / 바뀐 내용
 ---------------------
+2026-12-26 (Version 1.101)
+- 인디자인 글꼴 메뉴에 한글 이름이 뜨도록 했습니다.
+- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
+- 글자 모양과 가로 폭, 커닝은 1.100과 같습니다.
+- 맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
+  The Korean name now shows up in InDesign's font menu. Adds forms for vertical setting. Letterforms, widths and kerning are unchanged.
+
 2026-12-22 (Version 1.100)
 - 주, 조, 좌의 ㅈ이 질, 체의 ㅈ, ㅊ과 다른 모양이었습니다. 두 다리를 벌리던 꼴을 없애고, ㅅ, ㅈ, ㅊ 모두 오른 다리가 어깨에서 꺾여 기둥과 나란히 내려오는 한 가지 모양으로 맞췄습니다. 받침도 같습니다.
 - ㅈ, ㅊ의 왼 삐침이 윗줄 칼날이 끝나는 데서 바로 이어지게 했습니다.

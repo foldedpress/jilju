@@ -1,4 +1,4 @@
-# 질주체 Jilju 1.100
+# 질주체 Jilju 1.101
 
 ![질주체](images/og.png)
 
@@ -12,16 +12,21 @@ Stripe에는 글자의 위쪽에 속도선을 그었습니다. 줄은 아래로 
 
 [Jilju.zip](https://github.com/foldedpress/jilju/releases/latest/download/Jilju.zip): OTF, 웹용 WOFF2, 라이선스 전문
 
-지금까지는 맥의 크롬 브라우저에서만 확인했습니다. 종이에 찍어 보거나 인디자인, 일러스트레이터, 윈도에서 써 보지는 못했습니다.
+맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
 
-## 1.100에서 바뀐 내용
+## 1.101에서 바뀐 내용
 
-- 주, 조, 좌의 ㅈ이 질, 체의 ㅈ, ㅊ과 다른 모양이었습니다. 두 다리를 벌리던 꼴을 없애고, ㅅ, ㅈ, ㅊ 모두 오른 다리가 어깨에서 꺾여 기둥과 나란히 내려오는 한 가지 모양으로 맞췄습니다. 받침도 같습니다.
-- ㅈ, ㅊ의 왼 삐침이 윗줄 칼날이 끝나는 데서 바로 이어지게 했습니다.
-- ㅜ, ㅠ, ㅝ, ㅞ, ㅍ, ㄲ에서 칼날 끝과 기둥이 조금씩 어긋나 생긴 턱을 없앴습니다.
-- 짙기 편차 Regular 13.1%에서 12.8%로
+- 인디자인 글꼴 메뉴에 한글 이름이 뜨도록 했습니다.
+- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
+- 글자 모양과 가로 폭, 커닝은 1.100과 같습니다.
 
-짙기 편차는 글자마다 먹이 차지하는 넓이의 편차입니다. 작을수록 고릅니다. 전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+
+## 1.100을 받으셨다면
+
+인디자인을 끄고 앞 판의 파일을 새 파일로 바꿔 설치해 주세요. 이미 짜 둔 문서도 그대로 열립니다. 가로로 짠 글은 글자와 줄이 제자리에 있고, 세로로 짠 글은 부호와 글자 사이가 달라지니 줄 길이를 한번 살펴봐 주세요.
+
+맥에서 글꼴 이름이 계속 영문으로 보이면 인디자인을 끄고, 파인더의 '폴더로 이동'에서 `~/Library/Caches/Adobe InDesign`을 연 뒤 그 안의 `AdobeFnt_OSFonts.lst`를 찾아 지워 주세요. 지워도 인디자인이 켜지면서 새로 만드는 파일입니다.
 
 ## 견본
 
@@ -74,7 +79,7 @@ A heavy Hangul face slanted 12 degrees, with every horizontal stroke cut to a bl
 
 - All 11,172 modern Hangul syllables, Latin with European accents, Greek, figures, punctuation and symbols: 12,322 characters
 - Styles: Regular, Stripe
-- 1.100 gives ㅅ, ㅈ and ㅊ one skeleton in every position. So far it has been checked only in Chrome on macOS, not in print, InDesign, Illustrator or Windows.
+- 1.101 makes the Korean name show up in InDesign's font menu and adds forms for vertical setting. Letterforms, widths and kerning are the same as 1.100. Checked in Chrome and InDesign 2027 on macOS, not in print, Illustrator, Photoshop or Windows.
 - Free for commercial use under the SIL Open Font License 1.1
 
 This font was made with AI. Claude was used for the drawing scripts, font production, checks, web page and this document. Han Haram set the direction, chose between versions and pointed out what to fix. No image-generation AI was used.
